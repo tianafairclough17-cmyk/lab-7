@@ -1,0 +1,188 @@
+/*
+Theme Name:     odd jobs 
+Description:    
+Author:         tianafairclough17@gmail.com
+Template:       job-listing
+
+(optional values you can add: Theme URI, Author URI, Version, License, License URI, Tags, Text Domain)
+*/
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e4ed8;
+  --accent: #10b981;
+  --bg: #f4f6f8;
+  --card: #ffffff;
+  --text: #1f2933;
+  --subtext: #6b7280;
+  --border: #e5e7eb;
+  --radius: 10px;
+  --shadow: 0 4px 14px rgba(0,0,0,0.06);
+  --font: 'Inter', sans-serif;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+  background: var(--card);
+  border-bottom: 1px solid var(--border);
+}
+
+.site-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.nav a:hover {
+  color: var(--primary);
+}
+
+.search-bar {
+  padding: 20px 32px;
+  display: flex;
+  gap: 10px;
+}
+
+.search-bar input,
+.search-bar select {
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 14px;
+}
+
+.search-bar button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+.search-bar button:hover {
+  background: var(--primary-dark);
+}
+
+.jobs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+  padding: 20px 32px;
+}
+
+.job {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 18px;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.job h3 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.job p {
+  margin: 0;
+  font-size: 14px;
+  color: var(--subtext);
+}
+
+.job-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.location {
+  font-size: 12px;
+  color: var(--subtext);
+}
+
+.job button {
+  margin-top: 10px;
+  padding: 10px;
+  border: none;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: white;
+  cursor: pointer;
+}
+
+.job button:hover {
+  background: var(--primary-dark);
+}
+
+.post-job {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: var(--accent);
+  color: white;
+  padding: 14px 18px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  box-shadow: var(--shadow);
+}
+
+.post-job:hover {
+  opacity: 0.9;
+}
+
+.form-container {
+  max-width: 500px;
+  margin: 40px auto;
+  background: var(--card);
+  padding: 25px;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.form-container input,
+.form-container textarea {
+  width: 100%;
+  margin-bottom: 12px;
+  padding: 10px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 14px;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 12px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: var(--radius);
+}
+
+.form-container button:hover {
+  background: var(--primary-dark);
+}
